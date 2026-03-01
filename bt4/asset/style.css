@@ -1,0 +1,115 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f3f1ec;
+}
+
+.container {
+    width: 650px;
+    margin: 40px auto;
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+}
+
+.header {
+    background-color: #c62828;
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+
+.header h1 {
+    margin: 0;
+}
+
+.header p {
+    margin-top: 8px;
+    opacity: 0.9;
+}
+
+.todo-list {
+    padding: 20px;
+}
+
+.todo-item {
+    background-color: #f5ecd9;
+    padding: 18px 20px;
+    margin-bottom: 15px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    cursor: pointer;
+    border-left: 6px solid orange;
+    transition: 0.3s;
+}
+
+.todo-item:hover {
+    transform: scale(1.02);
+}
+
+.circle {
+    width: 22px;
+    height: 22px;
+    border-radius: 50%;
+    border: 2px solid #999;
+}
+
+.done {
+    background-color: #d7e4dc;
+    border-left: 6px solid #2e7d32;
+    text-decoration: line-through;
+    color: #555;
+}
+
+.done .circle {
+    background-color: #2e7d32;
+    border: none;
+    position: relative;
+}
+
+.done .circle::after {
+    content: "✓";
+    color: white;
+    position: absolute;
+    top: -3px;
+    left: 4px;
+    font-weight: bold;
+}
+
+.footer {
+    text-align: center;
+    padding: 15px;
+    background: #fafafa;
+    font-size: 14px;
+    color: #777;
+}
+
+.add-section {
+    display: flex;
+    gap: 10px;
+    padding: 20px;
+}
+
+.add-section input {
+    flex: 1;
+    padding: 12px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-size: 14px;
+}
+
+.add-section button {
+    padding: 12px 20px;
+    border-radius: 8px;
+    border: none;
+    background-color: #c62828;
+    color: white;
+    cursor: pointer;
+}
+
+.add-section button:hover {
+    opacity: 0.9;
+}
